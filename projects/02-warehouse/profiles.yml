@@ -1,0 +1,18 @@
+# Connection config lives outside the models on purpose: same models, different targets.
+fernwood:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('DZ_LAB_ROOT', '../..') }}/data/warehouse.duckdb"
+      threads: 2
+    snowflake:  # same project, real warehouse; fill env vars, then: dbt build --target snowflake
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT', '') }}"
+      user: "{{ env_var('SNOWFLAKE_USER', '') }}"
+      password: "{{ env_var('SNOWFLAKE_PASSWORD', '') }}"
+      role: "{{ env_var('SNOWFLAKE_ROLE', 'TRANSFORMER') }}"
+      warehouse: "{{ env_var('SNOWFLAKE_WAREHOUSE', 'TRANSFORMING') }}"
+      database: "{{ env_var('SNOWFLAKE_DATABASE', 'ANALYTICS') }}"
+      schema: dev
+      threads: 4

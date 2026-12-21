@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+data/
+projects/02-warehouse/target/
+projects/02-warehouse/logs/
+projects/02-warehouse/dbt_packages/
+logs/
+*.duckdb
+*.duckdb.wal

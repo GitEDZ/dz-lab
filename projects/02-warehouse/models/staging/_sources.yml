@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+  - name: raw
+    description: Parquet exports written by projects/01-fernwood-world.
+    meta:
+      external_location: "{{ env_var('DZ_LAB_ROOT', '../..') }}/data/raw/{name}.parquet"
+    tables:
+      - name: customers
+      - name: products
+      - name: orders
+        description: Raw export. Contains repeated rows (planted). Never query directly.
+      - name: order_items
+      - name: subscriptions
+      - name: support_tickets
+      - name: marketing_spend
+      - name: experiment_assignments

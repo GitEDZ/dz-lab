@@ -1,0 +1,30 @@
+[project]
+name = "dz-lab"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "dbt-core>=1.12.8",
+    "dbt-duckdb>=1.12.0",
+    "duckdb>=2.0.1",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pyarrow>=27.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["projects/01-fernwood-world"]
+testpaths = ["projects"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

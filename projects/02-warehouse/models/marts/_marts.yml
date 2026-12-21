@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: fct_orders
+    description: >
+      One row per order. net_revenue is THE revenue definition for this lab:
+      subtotal minus discount, completed orders only, shipping excluded.
+    columns:
+      - name: order_id
+        data_tests: [unique, not_null]
+      - name: net_revenue
+        data_tests: [not_null]
+  - name: fct_order_lines
+    data_tests:
+      - dbt_utils_free_unique_combo: {arguments: {columns: [order_id, line_number]}}
+  - name: dim_customers
+    columns:
+      - name: customer_id
+        data_tests: [unique, not_null]
+  - name: fct_subscriptions
+    columns:
+      - name: subscription_id
+        data_tests: [unique, not_null]
+  - name: fct_marketing_daily
+    data_tests:
+      - dbt_utils_free_unique_combo: {arguments: {columns: [day, channel]}}
