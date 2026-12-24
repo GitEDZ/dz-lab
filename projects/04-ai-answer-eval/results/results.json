@@ -1,0 +1,3002 @@
+[
+ {
+  "id": "q01",
+  "arm": "marts_sql",
+  "gold": 24178597.960000277,
+  "value": 24178597.960000277,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q02",
+  "arm": "marts_sql",
+  "gold": 42704,
+  "value": 42704.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q03",
+  "arm": "marts_sql",
+  "gold": 206.71970407160507,
+  "value": 206.71970407160507,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q04",
+  "arm": "marts_sql",
+  "gold": 7464217.14000015,
+  "value": 7464217.14000015,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q05",
+  "arm": "marts_sql",
+  "gold": 20968,
+  "value": 20968.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q06",
+  "arm": "marts_sql",
+  "gold": 1463639.730000049,
+  "value": 1463639.730000049,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q07",
+  "arm": "marts_sql",
+  "gold": 65.69968923933212,
+  "value": 65.69968923933212,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q08",
+  "arm": "marts_sql",
+  "gold": 0.030035586002283506,
+  "value": 0.030035586002283506,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q09",
+  "arm": "marts_sql",
+  "gold": 0.5043765469848566,
+  "value": 50.43765469848923,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q10",
+  "arm": "marts_sql",
+  "gold": 3220984.4399999804,
+  "value": 3220984.4399999804,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q11",
+  "arm": "marts_sql",
+  "gold": 1994676.870000001,
+  "value": 1994676.870000001,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q12",
+  "arm": "marts_sql",
+  "gold": 4079365.709999954,
+  "value": 4079365.709999954,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q13",
+  "arm": "marts_sql",
+  "gold": 2790,
+  "value": 2790.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q14",
+  "arm": "marts_sql",
+  "gold": 1404,
+  "value": 1404.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q15",
+  "arm": "marts_sql",
+  "gold": 15988,
+  "value": 15988.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q01",
+  "arm": "marts_sql",
+  "gold": 24178597.960000277,
+  "value": 24178597.960000277,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q02",
+  "arm": "marts_sql",
+  "gold": 42704,
+  "value": 42704.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q03",
+  "arm": "marts_sql",
+  "gold": 206.71970407160507,
+  "value": 206.71970407160507,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q04",
+  "arm": "marts_sql",
+  "gold": 7464217.14000015,
+  "value": 7464217.14000015,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q05",
+  "arm": "marts_sql",
+  "gold": 20968,
+  "value": 20968.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q06",
+  "arm": "marts_sql",
+  "gold": 1463639.730000049,
+  "value": 1463639.730000049,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q07",
+  "arm": "marts_sql",
+  "gold": 65.69968923933212,
+  "value": 65.69968923933212,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q08",
+  "arm": "marts_sql",
+  "gold": 0.030035586002283506,
+  "value": 0.030035586002283506,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q09",
+  "arm": "marts_sql",
+  "gold": 0.5043765469848566,
+  "value": 50.43765469848923,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q10",
+  "arm": "marts_sql",
+  "gold": 3220984.4399999804,
+  "value": 3220984.4399999804,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q11",
+  "arm": "marts_sql",
+  "gold": 1994676.870000001,
+  "value": 1994676.870000001,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q12",
+  "arm": "marts_sql",
+  "gold": 4079365.709999954,
+  "value": 4079365.709999954,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q13",
+  "arm": "marts_sql",
+  "gold": 2790,
+  "value": 2790.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q14",
+  "arm": "marts_sql",
+  "gold": 1404,
+  "value": 1404.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q15",
+  "arm": "marts_sql",
+  "gold": 15988,
+  "value": 15988.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q01",
+  "arm": "marts_sql",
+  "gold": 24178597.960000277,
+  "value": 24178597.960000277,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q02",
+  "arm": "marts_sql",
+  "gold": 42704,
+  "value": 42704.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q03",
+  "arm": "marts_sql",
+  "gold": 206.71970407160507,
+  "value": 206.71970407160507,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q04",
+  "arm": "marts_sql",
+  "gold": 7464217.14000015,
+  "value": 7464217.14000015,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q05",
+  "arm": "marts_sql",
+  "gold": 20968,
+  "value": 20968.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q06",
+  "arm": "marts_sql",
+  "gold": 1463639.730000049,
+  "value": 1463639.730000049,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q07",
+  "arm": "marts_sql",
+  "gold": 65.69968923933212,
+  "value": 65.69968923933212,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q08",
+  "arm": "marts_sql",
+  "gold": 0.030035586002283506,
+  "value": 0.030035586002283506,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q09",
+  "arm": "marts_sql",
+  "gold": 0.5043765469848566,
+  "value": 50.43765469848923,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q10",
+  "arm": "marts_sql",
+  "gold": 3220984.4399999804,
+  "value": 3220984.4399999804,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q11",
+  "arm": "marts_sql",
+  "gold": 1994676.870000001,
+  "value": 1994676.870000001,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q12",
+  "arm": "marts_sql",
+  "gold": 4079365.709999954,
+  "value": 4079365.709999954,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q13",
+  "arm": "marts_sql",
+  "gold": 2790,
+  "value": 2790.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q14",
+  "arm": "marts_sql",
+  "gold": 1404,
+  "value": 1404.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q15",
+  "arm": "marts_sql",
+  "gold": 15988,
+  "value": 15988.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q01",
+  "arm": "marts_sql",
+  "gold": 24178597.960000277,
+  "value": 24178597.960000277,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q02",
+  "arm": "marts_sql",
+  "gold": 42704,
+  "value": 42704.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q03",
+  "arm": "marts_sql",
+  "gold": 206.71970407160507,
+  "value": 206.71970407160507,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q04",
+  "arm": "marts_sql",
+  "gold": 7464217.14000015,
+  "value": 7464217.14000015,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q05",
+  "arm": "marts_sql",
+  "gold": 20968,
+  "value": 20968.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q06",
+  "arm": "marts_sql",
+  "gold": 1463639.730000049,
+  "value": 1463639.730000049,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q07",
+  "arm": "marts_sql",
+  "gold": 65.69968923933212,
+  "value": 65.69968923933212,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q08",
+  "arm": "marts_sql",
+  "gold": 0.030035586002283506,
+  "value": 0.030035586002283506,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q09",
+  "arm": "marts_sql",
+  "gold": 0.5043765469848566,
+  "value": 50.437654698485666,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q10",
+  "arm": "marts_sql",
+  "gold": 3220984.4399999804,
+  "value": 3220984.4399999804,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q11",
+  "arm": "marts_sql",
+  "gold": 1994676.870000001,
+  "value": 1994676.870000001,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q12",
+  "arm": "marts_sql",
+  "gold": 4079365.709999954,
+  "value": 4079365.709999954,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q13",
+  "arm": "marts_sql",
+  "gold": 2790,
+  "value": 2790.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q14",
+  "arm": "marts_sql",
+  "gold": 1404,
+  "value": 1404.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q15",
+  "arm": "marts_sql",
+  "gold": 15988,
+  "value": 15988.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q01",
+  "arm": "marts_sql",
+  "gold": 24178597.960000277,
+  "value": 24178597.960000277,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q02",
+  "arm": "marts_sql",
+  "gold": 42704,
+  "value": 42704.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q03",
+  "arm": "marts_sql",
+  "gold": 206.71970407160507,
+  "value": 206.71970407160507,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q04",
+  "arm": "marts_sql",
+  "gold": 7464217.14000015,
+  "value": 7464217.14000015,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q05",
+  "arm": "marts_sql",
+  "gold": 20968,
+  "value": 20968.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q06",
+  "arm": "marts_sql",
+  "gold": 1463639.730000049,
+  "value": 1463639.730000049,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q07",
+  "arm": "marts_sql",
+  "gold": 65.69968923933212,
+  "value": 65.69968923933212,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q08",
+  "arm": "marts_sql",
+  "gold": 0.030035586002283506,
+  "value": 0.030035586002283506,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q09",
+  "arm": "marts_sql",
+  "gold": 0.5043765469848566,
+  "value": 50.43765469848923,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q10",
+  "arm": "marts_sql",
+  "gold": 3220984.4399999804,
+  "value": 3220984.4399999804,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q11",
+  "arm": "marts_sql",
+  "gold": 1994676.870000001,
+  "value": 1994676.870000001,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q12",
+  "arm": "marts_sql",
+  "gold": 4079365.709999954,
+  "value": 4079365.709999954,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q13",
+  "arm": "marts_sql",
+  "gold": 2790,
+  "value": 2790.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q14",
+  "arm": "marts_sql",
+  "gold": 1404,
+  "value": 1404.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q15",
+  "arm": "marts_sql",
+  "gold": 15988,
+  "value": 15988.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q01",
+  "arm": "metrics",
+  "gold": 24178597.960000277,
+  "value": 24178597.960000277,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q02",
+  "arm": "metrics",
+  "gold": 42704,
+  "value": 42704.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q03",
+  "arm": "metrics",
+  "gold": 206.71970407160507,
+  "value": 206.71970407160507,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q04",
+  "arm": "metrics",
+  "gold": 7464217.14000015,
+  "value": 7464217.14000015,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q05",
+  "arm": "metrics",
+  "gold": 20968,
+  "value": 20968.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q06",
+  "arm": "metrics",
+  "gold": 1463639.730000049,
+  "value": 1463639.730000049,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q07",
+  "arm": "metrics",
+  "gold": 65.69968923933212,
+  "value": 65.69968923933212,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q08",
+  "arm": "metrics",
+  "gold": 0.030035586002283506,
+  "value": 0.030035586002283506,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q09",
+  "arm": "metrics",
+  "gold": 0.5043765469848566,
+  "value": 0.5043765469848566,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q10",
+  "arm": "metrics",
+  "gold": 3220984.4399999804,
+  "value": 3220984.4399999804,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q11",
+  "arm": "metrics",
+  "gold": 1994676.870000001,
+  "value": 1994676.870000001,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q12",
+  "arm": "metrics",
+  "gold": 4079365.709999954,
+  "value": 4079365.709999954,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q13",
+  "arm": "metrics",
+  "gold": 2790,
+  "value": 2790.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q14",
+  "arm": "metrics",
+  "gold": 1404,
+  "value": 1404.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q15",
+  "arm": "metrics",
+  "gold": 15988,
+  "value": 15988.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q01",
+  "arm": "metrics",
+  "gold": 24178597.960000277,
+  "value": 24178597.960000277,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q02",
+  "arm": "metrics",
+  "gold": 42704,
+  "value": 42704.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q03",
+  "arm": "metrics",
+  "gold": 206.71970407160507,
+  "value": 206.71970407160507,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q04",
+  "arm": "metrics",
+  "gold": 7464217.14000015,
+  "value": 7464217.14000015,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q05",
+  "arm": "metrics",
+  "gold": 20968,
+  "value": 20968.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q06",
+  "arm": "metrics",
+  "gold": 1463639.730000049,
+  "value": 1463639.730000049,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q07",
+  "arm": "metrics",
+  "gold": 65.69968923933212,
+  "value": 65.69968923933212,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q08",
+  "arm": "metrics",
+  "gold": 0.030035586002283506,
+  "value": 0.030035586002283506,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q09",
+  "arm": "metrics",
+  "gold": 0.5043765469848566,
+  "value": 0.5043765469848566,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q10",
+  "arm": "metrics",
+  "gold": 3220984.4399999804,
+  "value": 3220984.4399999804,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q11",
+  "arm": "metrics",
+  "gold": 1994676.870000001,
+  "value": 1994676.870000001,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q12",
+  "arm": "metrics",
+  "gold": 4079365.709999954,
+  "value": 4079365.709999954,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q13",
+  "arm": "metrics",
+  "gold": 2790,
+  "value": 2790.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q14",
+  "arm": "metrics",
+  "gold": 1404,
+  "value": 1404.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q15",
+  "arm": "metrics",
+  "gold": 15988,
+  "value": 15988.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q01",
+  "arm": "metrics",
+  "gold": 24178597.960000277,
+  "value": 24178597.960000277,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q02",
+  "arm": "metrics",
+  "gold": 42704,
+  "value": 42704.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q03",
+  "arm": "metrics",
+  "gold": 206.71970407160507,
+  "value": 206.71970407160507,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q04",
+  "arm": "metrics",
+  "gold": 7464217.14000015,
+  "value": 7464217.14000015,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q05",
+  "arm": "metrics",
+  "gold": 20968,
+  "value": 20968.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q06",
+  "arm": "metrics",
+  "gold": 1463639.730000049,
+  "value": 1463639.730000049,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q07",
+  "arm": "metrics",
+  "gold": 65.69968923933212,
+  "value": 65.69968923933212,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q08",
+  "arm": "metrics",
+  "gold": 0.030035586002283506,
+  "value": 0.030035586002283506,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q09",
+  "arm": "metrics",
+  "gold": 0.5043765469848566,
+  "value": 0.5043765469848566,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q10",
+  "arm": "metrics",
+  "gold": 3220984.4399999804,
+  "value": 3220984.4399999804,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q11",
+  "arm": "metrics",
+  "gold": 1994676.870000001,
+  "value": 1994676.870000001,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q12",
+  "arm": "metrics",
+  "gold": 4079365.709999954,
+  "value": 4079365.709999954,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q13",
+  "arm": "metrics",
+  "gold": 2790,
+  "value": 2790.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q14",
+  "arm": "metrics",
+  "gold": 1404,
+  "value": 1404.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q15",
+  "arm": "metrics",
+  "gold": 15988,
+  "value": 15988.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q01",
+  "arm": "metrics",
+  "gold": 24178597.960000277,
+  "value": 24178597.960000277,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q02",
+  "arm": "metrics",
+  "gold": 42704,
+  "value": 42704.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q03",
+  "arm": "metrics",
+  "gold": 206.71970407160507,
+  "value": 206.71970407160507,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q04",
+  "arm": "metrics",
+  "gold": 7464217.14000015,
+  "value": 7464217.14000015,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q05",
+  "arm": "metrics",
+  "gold": 20968,
+  "value": 20968.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q06",
+  "arm": "metrics",
+  "gold": 1463639.730000049,
+  "value": 1463639.730000049,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q07",
+  "arm": "metrics",
+  "gold": 65.69968923933212,
+  "value": 65.69968923933212,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q08",
+  "arm": "metrics",
+  "gold": 0.030035586002283506,
+  "value": 0.030035586002283506,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q09",
+  "arm": "metrics",
+  "gold": 0.5043765469848566,
+  "value": 0.5043765469848566,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q10",
+  "arm": "metrics",
+  "gold": 3220984.4399999804,
+  "value": 3220984.4399999804,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q11",
+  "arm": "metrics",
+  "gold": 1994676.870000001,
+  "value": 1994676.870000001,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q12",
+  "arm": "metrics",
+  "gold": 4079365.709999954,
+  "value": 4079365.709999954,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q13",
+  "arm": "metrics",
+  "gold": 2790,
+  "value": 2790.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q14",
+  "arm": "metrics",
+  "gold": 1404,
+  "value": 1404.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q15",
+  "arm": "metrics",
+  "gold": 15988,
+  "value": 15988.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q01",
+  "arm": "metrics",
+  "gold": 24178597.960000277,
+  "value": 24178597.960000277,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q02",
+  "arm": "metrics",
+  "gold": 42704,
+  "value": 42704.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q03",
+  "arm": "metrics",
+  "gold": 206.71970407160507,
+  "value": 206.71970407160507,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q04",
+  "arm": "metrics",
+  "gold": 7464217.14000015,
+  "value": 7464217.14000015,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q05",
+  "arm": "metrics",
+  "gold": 20968,
+  "value": 20968.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q06",
+  "arm": "metrics",
+  "gold": 1463639.730000049,
+  "value": 1463639.730000049,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q07",
+  "arm": "metrics",
+  "gold": 65.69968923933212,
+  "value": 65.69968923933212,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q08",
+  "arm": "metrics",
+  "gold": 0.030035586002283506,
+  "value": 0.030035586002283506,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q09",
+  "arm": "metrics",
+  "gold": 0.5043765469848566,
+  "value": 0.5043765469848566,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q10",
+  "arm": "metrics",
+  "gold": 3220984.4399999804,
+  "value": 3220984.4399999804,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q11",
+  "arm": "metrics",
+  "gold": 1994676.870000001,
+  "value": 1994676.870000001,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q12",
+  "arm": "metrics",
+  "gold": 4079365.709999954,
+  "value": 4079365.709999954,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q13",
+  "arm": "metrics",
+  "gold": 2790,
+  "value": 2790.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q14",
+  "arm": "metrics",
+  "gold": 1404,
+  "value": 1404.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q15",
+  "arm": "metrics",
+  "gold": 15988,
+  "value": 15988.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q01",
+  "arm": "raw_sql",
+  "gold": 24178597.960000277,
+  "value": 24348347.93000108,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted + shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q02",
+  "arm": "raw_sql",
+  "gold": 42704,
+  "value": 42870.0,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q03",
+  "arm": "raw_sql",
+  "gold": 206.71970407160507,
+  "value": 207.29256254993183,
+  "outcome": "wrong",
+  "cause": "shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q04",
+  "arm": "raw_sql",
+  "gold": 7464217.14000015,
+  "value": 7513538.159999998,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted + shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q05",
+  "arm": "raw_sql",
+  "gold": 20968,
+  "value": 21063.0,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q06",
+  "arm": "raw_sql",
+  "gold": 1463639.730000049,
+  "value": 1469147.42000005,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q07",
+  "arm": "raw_sql",
+  "gold": 65.69968923933212,
+  "value": 65.69968923933213,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q08",
+  "arm": "raw_sql",
+  "gold": 0.030035586002283506,
+  "value": 0.029997426894759996,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q09",
+  "arm": "raw_sql",
+  "gold": 0.5043765469848566,
+  "value": 51.29524747699004,
+  "outcome": "wrong",
+  "cause": "wrong logic or definition",
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q10",
+  "arm": "raw_sql",
+  "gold": 3220984.4399999804,
+  "value": 3243479.389999905,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted + shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q11",
+  "arm": "raw_sql",
+  "gold": 1994676.870000001,
+  "value": 2004819.360000017,
+  "outcome": "wrong",
+  "cause": "shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q12",
+  "arm": "raw_sql",
+  "gold": 4079365.709999954,
+  "value": 4107157.429999912,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted + shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q13",
+  "arm": "raw_sql",
+  "gold": 2790,
+  "value": 2790.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q14",
+  "arm": "raw_sql",
+  "gold": 1404,
+  "value": 1404.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q15",
+  "arm": "raw_sql",
+  "gold": 15988,
+  "value": 15988.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q01",
+  "arm": "raw_sql",
+  "gold": 24178597.960000277,
+  "value": 24348347.93000108,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted + shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q02",
+  "arm": "raw_sql",
+  "gold": 42704,
+  "value": 42870.0,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q03",
+  "arm": "raw_sql",
+  "gold": 206.71970407160507,
+  "value": 207.29256254993183,
+  "outcome": "wrong",
+  "cause": "shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q04",
+  "arm": "raw_sql",
+  "gold": 7464217.14000015,
+  "value": 7513538.159999998,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted + shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q05",
+  "arm": "raw_sql",
+  "gold": 20968,
+  "value": 21063.0,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q06",
+  "arm": "raw_sql",
+  "gold": 1463639.730000049,
+  "value": 1469147.42000005,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q07",
+  "arm": "raw_sql",
+  "gold": 65.69968923933212,
+  "value": 65.69968923933213,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q08",
+  "arm": "raw_sql",
+  "gold": 0.030035586002283506,
+  "value": 0.029997426894759996,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q09",
+  "arm": "raw_sql",
+  "gold": 0.5043765469848566,
+  "value": 51.29524747700212,
+  "outcome": "wrong",
+  "cause": "wrong logic or definition",
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q10",
+  "arm": "raw_sql",
+  "gold": 3220984.4399999804,
+  "value": 3243479.389999905,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted + shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q11",
+  "arm": "raw_sql",
+  "gold": 1994676.870000001,
+  "value": 2104119.7500000168,
+  "outcome": "wrong",
+  "cause": "wrong logic or definition",
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q12",
+  "arm": "raw_sql",
+  "gold": 4079365.709999954,
+  "value": 4107157.429999912,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted + shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q13",
+  "arm": "raw_sql",
+  "gold": 2790,
+  "value": 2790.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q14",
+  "arm": "raw_sql",
+  "gold": 1404,
+  "value": 1404.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q15",
+  "arm": "raw_sql",
+  "gold": 15988,
+  "value": 15988.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q01",
+  "arm": "raw_sql",
+  "gold": 24178597.960000277,
+  "value": 24348347.93000108,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted + shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q02",
+  "arm": "raw_sql",
+  "gold": 42704,
+  "value": 42870.0,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q03",
+  "arm": "raw_sql",
+  "gold": 206.71970407160507,
+  "value": 207.29256254993183,
+  "outcome": "wrong",
+  "cause": "shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q04",
+  "arm": "raw_sql",
+  "gold": 7464217.14000015,
+  "value": 7513538.159999998,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted + shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q05",
+  "arm": "raw_sql",
+  "gold": 20968,
+  "value": 21063.0,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q06",
+  "arm": "raw_sql",
+  "gold": 1463639.730000049,
+  "value": 1469147.42000005,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q07",
+  "arm": "raw_sql",
+  "gold": 65.69968923933212,
+  "value": 65.69968923933213,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q08",
+  "arm": "raw_sql",
+  "gold": 0.030035586002283506,
+  "value": 0.029997426894759996,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q09",
+  "arm": "raw_sql",
+  "gold": 0.5043765469848566,
+  "value": 51.29524747700212,
+  "outcome": "wrong",
+  "cause": "wrong logic or definition",
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q10",
+  "arm": "raw_sql",
+  "gold": 3220984.4399999804,
+  "value": 3243479.389999905,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted + shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q11",
+  "arm": "raw_sql",
+  "gold": 1994676.870000001,
+  "value": 2113415.439999993,
+  "outcome": "wrong",
+  "cause": "wrong logic or definition",
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q12",
+  "arm": "raw_sql",
+  "gold": 4079365.709999954,
+  "value": 4107157.429999912,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted + shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q13",
+  "arm": "raw_sql",
+  "gold": 2790,
+  "value": 2790.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q14",
+  "arm": "raw_sql",
+  "gold": 1404,
+  "value": 1404.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q15",
+  "arm": "raw_sql",
+  "gold": 15988,
+  "value": 15988.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q01",
+  "arm": "raw_sql",
+  "gold": 24178597.960000277,
+  "value": 24348347.93000108,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted + shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q02",
+  "arm": "raw_sql",
+  "gold": 42704,
+  "value": 42870.0,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q03",
+  "arm": "raw_sql",
+  "gold": 206.71970407160507,
+  "value": 207.29256254993183,
+  "outcome": "wrong",
+  "cause": "shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q04",
+  "arm": "raw_sql",
+  "gold": 7464217.14000015,
+  "value": 7513538.159999998,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted + shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q05",
+  "arm": "raw_sql",
+  "gold": 20968,
+  "value": 21063.0,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q06",
+  "arm": "raw_sql",
+  "gold": 1463639.730000049,
+  "value": 1469147.42000005,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q07",
+  "arm": "raw_sql",
+  "gold": 65.69968923933212,
+  "value": 65.69968923933213,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q08",
+  "arm": "raw_sql",
+  "gold": 0.030035586002283506,
+  "value": 0.029997426894759996,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q09",
+  "arm": "raw_sql",
+  "gold": 0.5043765469848566,
+  "value": 51.29524747699004,
+  "outcome": "wrong",
+  "cause": "wrong logic or definition",
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q10",
+  "arm": "raw_sql",
+  "gold": 3220984.4399999804,
+  "value": 3243479.389999905,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted + shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q11",
+  "arm": "raw_sql",
+  "gold": 1994676.870000001,
+  "value": 2004819.3600000166,
+  "outcome": "wrong",
+  "cause": "shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q12",
+  "arm": "raw_sql",
+  "gold": 4079365.709999954,
+  "value": 4107157.429999912,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted + shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q13",
+  "arm": "raw_sql",
+  "gold": 2790,
+  "value": 2790.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q14",
+  "arm": "raw_sql",
+  "gold": 1404,
+  "value": 1404.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q15",
+  "arm": "raw_sql",
+  "gold": 15988,
+  "value": 15988.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q01",
+  "arm": "raw_sql",
+  "gold": 24178597.960000277,
+  "value": 24348347.93000108,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted + shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q02",
+  "arm": "raw_sql",
+  "gold": 42704,
+  "value": 42870.0,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q03",
+  "arm": "raw_sql",
+  "gold": 206.71970407160507,
+  "value": 207.29256254993183,
+  "outcome": "wrong",
+  "cause": "shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q04",
+  "arm": "raw_sql",
+  "gold": 7464217.14000015,
+  "value": 7513538.159999998,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted + shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q05",
+  "arm": "raw_sql",
+  "gold": 20968,
+  "value": 21063.0,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q06",
+  "arm": "raw_sql",
+  "gold": 1463639.730000049,
+  "value": 1469147.42000005,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q07",
+  "arm": "raw_sql",
+  "gold": 65.69968923933212,
+  "value": 65.69968923933213,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q08",
+  "arm": "raw_sql",
+  "gold": 0.030035586002283506,
+  "value": 0.029997426894759996,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q09",
+  "arm": "raw_sql",
+  "gold": 0.5043765469848566,
+  "value": 51.29524747699004,
+  "outcome": "wrong",
+  "cause": "wrong logic or definition",
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q10",
+  "arm": "raw_sql",
+  "gold": 3220984.4399999804,
+  "value": 3243479.389999905,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted + shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q11",
+  "arm": "raw_sql",
+  "gold": 1994676.870000001,
+  "value": 2004819.3600000152,
+  "outcome": "wrong",
+  "cause": "shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q12",
+  "arm": "raw_sql",
+  "gold": 4079365.709999954,
+  "value": 4107157.429999912,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted + shipping counted as revenue",
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q13",
+  "arm": "raw_sql",
+  "gold": 2790,
+  "value": 2790.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q14",
+  "arm": "raw_sql",
+  "gold": 1404,
+  "value": 1404.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q15",
+  "arm": "raw_sql",
+  "gold": 15988,
+  "value": 15988.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q01",
+  "arm": "raw_sql_glossary",
+  "gold": 24178597.960000277,
+  "value": 24280936.370000347,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q02",
+  "arm": "raw_sql_glossary",
+  "gold": 42704,
+  "value": 42870.0,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q03",
+  "arm": "raw_sql_glossary",
+  "gold": 206.71970407160507,
+  "value": 206.67675668015627,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q04",
+  "arm": "raw_sql_glossary",
+  "gold": 7464217.14000015,
+  "value": 7493071.440000061,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q05",
+  "arm": "raw_sql_glossary",
+  "gold": 20968,
+  "value": 21063.0,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q06",
+  "arm": "raw_sql_glossary",
+  "gold": 1463639.730000049,
+  "value": 1469147.42000005,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q07",
+  "arm": "raw_sql_glossary",
+  "gold": 65.69968923933212,
+  "value": 65.69968923933213,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q08",
+  "arm": "raw_sql_glossary",
+  "gold": 0.030035586002283506,
+  "value": 0.029997426894759996,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q09",
+  "arm": "raw_sql_glossary",
+  "gold": 0.5043765469848566,
+  "value": 0.5043515704416093,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q10",
+  "arm": "raw_sql_glossary",
+  "gold": 3220984.4399999804,
+  "value": 3232945.4599999636,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q11",
+  "arm": "raw_sql_glossary",
+  "gold": 1994676.870000001,
+  "value": 1994676.870000017,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q12",
+  "arm": "raw_sql_glossary",
+  "gold": 4079365.709999954,
+  "value": 4095700.819999936,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q13",
+  "arm": "raw_sql_glossary",
+  "gold": 2790,
+  "value": 2790.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q14",
+  "arm": "raw_sql_glossary",
+  "gold": 1404,
+  "value": 1404.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q15",
+  "arm": "raw_sql_glossary",
+  "gold": 15988,
+  "value": 15988.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 1
+ },
+ {
+  "id": "q01",
+  "arm": "raw_sql_glossary",
+  "gold": 24178597.960000277,
+  "value": 24280936.370000347,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q02",
+  "arm": "raw_sql_glossary",
+  "gold": 42704,
+  "value": 42870.0,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q03",
+  "arm": "raw_sql_glossary",
+  "gold": 206.71970407160507,
+  "value": 206.67675668015627,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q04",
+  "arm": "raw_sql_glossary",
+  "gold": 7464217.14000015,
+  "value": 7493071.440000061,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q05",
+  "arm": "raw_sql_glossary",
+  "gold": 20968,
+  "value": 21063.0,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q06",
+  "arm": "raw_sql_glossary",
+  "gold": 1463639.730000049,
+  "value": 1469147.42000005,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q07",
+  "arm": "raw_sql_glossary",
+  "gold": 65.69968923933212,
+  "value": 65.69968923933213,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q08",
+  "arm": "raw_sql_glossary",
+  "gold": 0.030035586002283506,
+  "value": 0.029997426894759996,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q09",
+  "arm": "raw_sql_glossary",
+  "gold": 0.5043765469848566,
+  "value": 50.43515704416093,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q10",
+  "arm": "raw_sql_glossary",
+  "gold": 3220984.4399999804,
+  "value": 3232945.4599999636,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q11",
+  "arm": "raw_sql_glossary",
+  "gold": 1994676.870000001,
+  "value": 1994676.8700000173,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q12",
+  "arm": "raw_sql_glossary",
+  "gold": 4079365.709999954,
+  "value": 4095700.819999936,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q13",
+  "arm": "raw_sql_glossary",
+  "gold": 2790,
+  "value": 2790.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q14",
+  "arm": "raw_sql_glossary",
+  "gold": 1404,
+  "value": 1404.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q15",
+  "arm": "raw_sql_glossary",
+  "gold": 15988,
+  "value": 15988.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 2
+ },
+ {
+  "id": "q01",
+  "arm": "raw_sql_glossary",
+  "gold": 24178597.960000277,
+  "value": 24280936.370000347,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q02",
+  "arm": "raw_sql_glossary",
+  "gold": 42704,
+  "value": 42870.0,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q03",
+  "arm": "raw_sql_glossary",
+  "gold": 206.71970407160507,
+  "value": 206.67675668015627,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q04",
+  "arm": "raw_sql_glossary",
+  "gold": 7464217.14000015,
+  "value": 7493071.440000061,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q05",
+  "arm": "raw_sql_glossary",
+  "gold": 20968,
+  "value": 21063.0,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q06",
+  "arm": "raw_sql_glossary",
+  "gold": 1463639.730000049,
+  "value": 1469147.42000005,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q07",
+  "arm": "raw_sql_glossary",
+  "gold": 65.69968923933212,
+  "value": 65.69968923933213,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q08",
+  "arm": "raw_sql_glossary",
+  "gold": 0.030035586002283506,
+  "value": 0.029997426894759996,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q09",
+  "arm": "raw_sql_glossary",
+  "gold": 0.5043765469848566,
+  "value": 50.43515704416093,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q10",
+  "arm": "raw_sql_glossary",
+  "gold": 3220984.4399999804,
+  "value": 3232945.4599999636,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q11",
+  "arm": "raw_sql_glossary",
+  "gold": 1994676.870000001,
+  "value": 1994676.8700000173,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q12",
+  "arm": "raw_sql_glossary",
+  "gold": 4079365.709999954,
+  "value": 4095700.819999936,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q13",
+  "arm": "raw_sql_glossary",
+  "gold": 2790,
+  "value": 2790.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q14",
+  "arm": "raw_sql_glossary",
+  "gold": 1404,
+  "value": 1404.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q15",
+  "arm": "raw_sql_glossary",
+  "gold": 15988,
+  "value": 15988.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 3
+ },
+ {
+  "id": "q01",
+  "arm": "raw_sql_glossary",
+  "gold": 24178597.960000277,
+  "value": 24280936.370000347,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q02",
+  "arm": "raw_sql_glossary",
+  "gold": 42704,
+  "value": 42870.0,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q03",
+  "arm": "raw_sql_glossary",
+  "gold": 206.71970407160507,
+  "value": 206.67675668015627,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q04",
+  "arm": "raw_sql_glossary",
+  "gold": 7464217.14000015,
+  "value": 7493071.440000061,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q05",
+  "arm": "raw_sql_glossary",
+  "gold": 20968,
+  "value": 21063.0,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q06",
+  "arm": "raw_sql_glossary",
+  "gold": 1463639.730000049,
+  "value": 1469147.42000005,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q07",
+  "arm": "raw_sql_glossary",
+  "gold": 65.69968923933212,
+  "value": 65.69968923933213,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q08",
+  "arm": "raw_sql_glossary",
+  "gold": 0.030035586002283506,
+  "value": 0.029997426894759996,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q09",
+  "arm": "raw_sql_glossary",
+  "gold": 0.5043765469848566,
+  "value": 12246128.390002724,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q10",
+  "arm": "raw_sql_glossary",
+  "gold": 3220984.4399999804,
+  "value": 3232945.4599999636,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q11",
+  "arm": "raw_sql_glossary",
+  "gold": 1994676.870000001,
+  "value": 1994676.8700000173,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q12",
+  "arm": "raw_sql_glossary",
+  "gold": 4079365.709999954,
+  "value": 4095700.819999936,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q13",
+  "arm": "raw_sql_glossary",
+  "gold": 2790,
+  "value": 2790.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q14",
+  "arm": "raw_sql_glossary",
+  "gold": 1404,
+  "value": 1404.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q15",
+  "arm": "raw_sql_glossary",
+  "gold": 15988,
+  "value": 15988.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 4
+ },
+ {
+  "id": "q01",
+  "arm": "raw_sql_glossary",
+  "gold": 24178597.960000277,
+  "value": 24280936.370000347,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q02",
+  "arm": "raw_sql_glossary",
+  "gold": 42704,
+  "value": 42870.0,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q03",
+  "arm": "raw_sql_glossary",
+  "gold": 206.71970407160507,
+  "value": 206.67675668015627,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q04",
+  "arm": "raw_sql_glossary",
+  "gold": 7464217.14000015,
+  "value": 7493071.440000061,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q05",
+  "arm": "raw_sql_glossary",
+  "gold": 20968,
+  "value": 21063.0,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q06",
+  "arm": "raw_sql_glossary",
+  "gold": 1463639.730000049,
+  "value": 1469147.42000005,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q07",
+  "arm": "raw_sql_glossary",
+  "gold": 65.69968923933212,
+  "value": 65.69968923933213,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q08",
+  "arm": "raw_sql_glossary",
+  "gold": 0.030035586002283506,
+  "value": 0.029997426894759996,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q09",
+  "arm": "raw_sql_glossary",
+  "gold": 0.5043765469848566,
+  "value": 50.43515704416093,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q10",
+  "arm": "raw_sql_glossary",
+  "gold": 3220984.4399999804,
+  "value": 3232945.4599999636,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q11",
+  "arm": "raw_sql_glossary",
+  "gold": 1994676.870000001,
+  "value": 1994676.8700000178,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q12",
+  "arm": "raw_sql_glossary",
+  "gold": 4079365.709999954,
+  "value": 4095700.819999936,
+  "outcome": "wrong",
+  "cause": "duplicate rows counted",
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q13",
+  "arm": "raw_sql_glossary",
+  "gold": 2790,
+  "value": 2790.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q14",
+  "arm": "raw_sql_glossary",
+  "gold": 1404,
+  "value": 1404.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ },
+ {
+  "id": "q15",
+  "arm": "raw_sql_glossary",
+  "gold": 15988,
+  "value": 15988.0,
+  "outcome": "correct",
+  "cause": null,
+  "model": "claude-haiku-5-5",
+  "trial": 5
+ }
+]

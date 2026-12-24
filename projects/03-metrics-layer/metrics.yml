@@ -1,0 +1,150 @@
+# Fernwood metrics layer. One place where every business number is defined.
+# A "model" is a mart table plus the dimensions you may slice it by.
+# A "metric" is a named formula on a model. Nobody writes revenue SQL by hand again.
+version: 1
+
+models:
+  orders:
+    table: marts.fct_orders
+    time: order_date
+    joins:
+      customers: {table: marts.dim_customers, key: customer_id}
+    dimensions:
+      status: {expr: base.status, description: "completed, cancelled or refunded"}
+      discount_code: {expr: "coalesce(base.discount_code, 'none')", description: "WELCOME10, SEASON15 or none"}
+      is_first_order: {expr: base.is_first_order, description: "true when this is the customer's first ever order, counting orders of any status"}
+      region: {expr: customers.region, description: "customer region: West, Central, East, South"}
+      acquisition_channel: {expr: customers.acquisition_channel, description: "how the customer was acquired: search, social, email, direct, referral"}
+
+  order_lines:
+    table: marts.fct_order_lines
+    time: order_date
+    joins:
+      customers: {table: marts.dim_customers, key: customer_id}
+      products: {table: marts.dim_products, key: product_id}
+    dimensions:
+      category: {expr: base.category, description: "product category: Kitchen, Bedding, Decor, Bath, Outdoor"}
+      product_name: {expr: products.product_name, description: "product name"}
+      region: {expr: customers.region, description: "customer region"}
+      acquisition_channel: {expr: customers.acquisition_channel, description: "how the customer was acquired"}
+
+  marketing:
+    table: marts.fct_marketing_daily
+    time: day
+    dimensions:
+      acquisition_channel: {expr: base.channel, description: "search, social, email (paid); direct, referral (organic, zero spend)"}
+
+  subscriptions:
+    table: marts.fct_subscriptions
+    time: started_on
+    joins:
+      customers: {table: marts.dim_customers, key: customer_id}
+    dimensions:
+      region: {expr: customers.region, description: "customer region"}
+      acquisition_channel: {expr: customers.acquisition_channel, description: "how the customer was acquired"}
+
+  tickets:
+    table: marts.fct_support_tickets
+    time: opened_date
+    joins:
+      customers: {table: marts.dim_customers, key: customer_id}
+    dimensions:
+      ticket_type: {expr: base.ticket_type, description: "late_delivery, damaged_item, wrong_item, billing, other"}
+      region: {expr: customers.region, description: "customer region"}
+
+metrics:
+  net_revenue:
+    model: orders
+    expr: sum(base.net_revenue)
+    format: currency
+    description: "Revenue. Subtotal minus discounts on completed orders. Excludes shipping fees, cancelled and refunded orders."
+  orders_placed:
+    model: orders
+    expr: count(*)
+    format: integer
+    description: "All orders placed, any status."
+  completed_orders:
+    model: orders
+    expr: count(*) filter (where base.is_completed)
+    format: integer
+    description: "Orders with status completed."
+  cancelled_orders:
+    model: orders
+    expr: count(*) filter (where base.status = 'cancelled')
+    format: integer
+    description: "Orders with status cancelled."
+  refunded_orders:
+    model: orders
+    expr: count(*) filter (where base.status = 'refunded')
+    format: integer
+    description: "Orders with status refunded."
+  active_buyers:
+    model: orders
+    expr: count(distinct base.customer_id) filter (where base.is_completed)
+    format: integer
+    description: "Distinct customers with at least one completed order in the period. Not additive across periods."
+  gross_margin:
+    model: orders
+    expr: sum(base.net_revenue - base.cogs)
+    format: currency
+    description: "Net revenue minus cost of goods sold, completed orders."
+  average_order_value:
+    type: ratio
+    numerator: net_revenue
+    denominator: completed_orders
+    format: currency
+    description: "Net revenue per completed order."
+  cancel_rate:
+    type: ratio
+    numerator: cancelled_orders
+    denominator: orders_placed
+    format: percent
+    description: "Share of placed orders that were cancelled."
+  refund_rate:
+    type: ratio
+    numerator: refunded_orders
+    denominator: orders_placed
+    format: percent
+    description: "Share of placed orders that were refunded."
+  gross_margin_pct:
+    type: ratio
+    numerator: gross_margin
+    denominator: net_revenue
+    format: percent
+    description: "Gross margin as a share of net revenue."
+  units_sold:
+    model: order_lines
+    expr: sum(base.quantity) filter (where base.status = 'completed')
+    format: integer
+    description: "Units on completed orders."
+  item_sales:
+    model: order_lines
+    expr: sum(base.line_amount) filter (where base.status = 'completed')
+    format: currency
+    description: "Sales at the price paid, before order-level discounts, completed orders. Use this to split sales by product or category."
+  marketing_spend:
+    model: marketing
+    expr: sum(base.spend)
+    format: currency
+    description: "Paid marketing spend."
+  new_customers:
+    model: marketing
+    expr: sum(base.signups)
+    format: integer
+    description: "Customers who signed up, by signup date."
+  customer_acquisition_cost:
+    type: ratio
+    numerator: marketing_spend
+    denominator: new_customers
+    format: currency
+    description: "Marketing spend per new customer. Slice or filter by acquisition_channel for a channel's CAC; unsliced it is blended across paid and organic."
+  plus_subscriptions_started:
+    model: subscriptions
+    expr: count(*)
+    format: integer
+    description: "Fernwood Plus subscriptions started, by start date."
+  support_tickets:
+    model: tickets
+    expr: count(*)
+    format: integer
+    description: "Support tickets opened, by open date."

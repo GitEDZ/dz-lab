@@ -6,9 +6,13 @@ dependencies = [
     "dbt-core>=1.12.8",
     "dbt-duckdb>=1.12.0",
     "duckdb>=2.0.1",
+    "mcp>=2.4.1",
     "numpy>=2.5.5",
     "pandas>=3.1.2",
     "pyarrow>=27.0.0",
+    "pyyaml>=6.0.5",
+    "scikit-learn>=1.10.0",
+    "scipy>=1.18.1",
 ]
 
 [dependency-groups]
@@ -18,7 +22,17 @@ dev = [
 ]
 
 [tool.pytest.ini_options]
-pythonpath = ["projects/01-fernwood-world"]
+pythonpath = [
+    "projects/01-fernwood-world",
+    "projects/03-metrics-layer",
+    "projects/04-ai-answer-eval",
+    "projects/05-experimentation",
+    "projects/06-forecasting",
+    "projects/07-customer-ml",
+    "projects/08-document-search",
+    "projects/09-mcp-server",
+    "projects/10-tiny-gpt",
+]
 testpaths = ["projects"]
 addopts = "-q"
 

@@ -1,0 +1,84 @@
+# Fifteen questions a VP would ask, in the words a VP would use.
+# gold_sql runs on the tested marts and is the answer key.
+# reference_query is one metrics-layer request that gets the same answer (proved by a test).
+# kind: scalar = one number; label = a name plus a number. percent answers may be 0.03 or 3.0.
+questions:
+  - id: q01
+    ask: "What was revenue in 2025?"
+    kind: scalar
+    gold_sql: "select sum(net_revenue) from marts.fct_orders where order_date between '2025-01-01' and '2025-12-31'"
+    reference_query: {metrics: [net_revenue], start: "2025-01-01", end: "2025-12-31"}
+  - id: q02
+    ask: "How many orders were completed in 2024?"
+    kind: scalar
+    gold_sql: "select count(*) from marts.fct_orders where is_completed and order_date between '2024-01-01' and '2024-12-31'"
+    reference_query: {metrics: [completed_orders], start: "2024-01-01", end: "2024-12-31"}
+  - id: q03
+    ask: "What was the average order value in Q4 2025?"
+    kind: scalar
+    gold_sql: "select sum(net_revenue) / count(*) filter (where is_completed) from marts.fct_orders where order_date between '2025-10-01' and '2025-12-31'"
+    reference_query: {metrics: [average_order_value], start: "2025-10-01", end: "2025-12-31"}
+  - id: q04
+    ask: "Which region had the highest revenue in 2025, and how much was it?"
+    kind: label
+    label: region
+    gold_sql: "select c.region, sum(o.net_revenue) from marts.fct_orders o join marts.dim_customers c using (customer_id) where o.order_date between '2025-01-01' and '2025-12-31' group by 1 order by 2 desc limit 1"
+    reference_query: {metrics: [net_revenue], group_by: [region], start: "2025-01-01", end: "2025-12-31", order_by: "-net_revenue", limit: 1}
+  - id: q05
+    ask: "How many units of Kitchen products did we sell in 2024?"
+    kind: scalar
+    gold_sql: "select sum(quantity) from marts.fct_order_lines where status = 'completed' and category = 'Kitchen' and order_date between '2024-01-01' and '2024-12-31'"
+    reference_query: {metrics: [units_sold], filters: [{dimension: category, op: "=", value: Kitchen}], start: "2024-01-01", end: "2024-12-31"}
+  - id: q06
+    ask: "What were Bedding sales in 2024, before order-level discounts?"
+    kind: scalar
+    gold_sql: "select sum(line_amount) from marts.fct_order_lines where status = 'completed' and category = 'Bedding' and order_date between '2024-01-01' and '2024-12-31'"
+    reference_query: {metrics: [item_sales], filters: [{dimension: category, op: "=", value: Bedding}], start: "2024-01-01", end: "2024-12-31"}
+  - id: q07
+    ask: "What did it cost us to acquire a customer through the social channel in 2025?"
+    kind: scalar
+    gold_sql: "select sum(spend) / sum(signups) from marts.fct_marketing_daily where channel = 'social' and day between '2025-01-01' and '2025-12-31'"
+    reference_query: {metrics: [customer_acquisition_cost], filters: [{dimension: acquisition_channel, op: "=", value: social}], start: "2025-01-01", end: "2025-12-31"}
+  - id: q08
+    ask: "What share of the orders placed in 2025 were cancelled?"
+    kind: scalar
+    percent: true
+    gold_sql: "select count(*) filter (where status = 'cancelled') / count(*) from marts.fct_orders where order_date between '2025-01-01' and '2025-12-31'"
+    reference_query: {metrics: [cancel_rate], start: "2025-01-01", end: "2025-12-31"}
+  - id: q09
+    ask: "What was our gross margin percentage in 2025?"
+    kind: scalar
+    percent: true
+    gold_sql: "select sum(net_revenue - cogs) / sum(net_revenue) from marts.fct_orders where order_date between '2025-01-01' and '2025-12-31'"
+    reference_query: {metrics: [gross_margin_pct], start: "2025-01-01", end: "2025-12-31"}
+  - id: q10
+    ask: "Which month of 2025 had the highest revenue, and how much was it?"
+    kind: label
+    label: month
+    gold_sql: "select date_trunc('month', order_date)::date, sum(net_revenue) from marts.fct_orders where order_date between '2025-01-01' and '2025-12-31' group by 1 order by 2 desc limit 1"
+    reference_query: {metrics: [net_revenue], grain: month, start: "2025-01-01", end: "2025-12-31", order_by: "-net_revenue", limit: 1}
+  - id: q11
+    ask: "How much of 2025 revenue came from customers' first-ever orders?"
+    kind: scalar
+    gold_sql: "select sum(net_revenue) from marts.fct_orders where is_first_order and order_date between '2025-01-01' and '2025-12-31'"
+    reference_query: {metrics: [net_revenue], filters: [{dimension: is_first_order, op: "=", value: true}], start: "2025-01-01", end: "2025-12-31"}
+  - id: q12
+    ask: "How much 2025 revenue came from customers we acquired through email?"
+    kind: scalar
+    gold_sql: "select sum(o.net_revenue) from marts.fct_orders o join marts.dim_customers c using (customer_id) where c.acquisition_channel = 'email' and o.order_date between '2025-01-01' and '2025-12-31'"
+    reference_query: {metrics: [net_revenue], filters: [{dimension: acquisition_channel, op: "=", value: email}], start: "2025-01-01", end: "2025-12-31"}
+  - id: q13
+    ask: "How many new customers signed up in Q3 2025?"
+    kind: scalar
+    gold_sql: "select count(*) from marts.dim_customers where signup_date between '2025-07-01' and '2025-09-30'"
+    reference_query: {metrics: [new_customers], start: "2025-07-01", end: "2025-09-30"}
+  - id: q14
+    ask: "How many support tickets about damaged items were opened in 2025?"
+    kind: scalar
+    gold_sql: "select count(*) from marts.fct_support_tickets where ticket_type = 'damaged_item' and opened_date between '2025-01-01' and '2025-12-31'"
+    reference_query: {metrics: [support_tickets], filters: [{dimension: ticket_type, op: "=", value: damaged_item}], start: "2025-01-01", end: "2025-12-31"}
+  - id: q15
+    ask: "How many different customers completed at least one order in 2025?"
+    kind: scalar
+    gold_sql: "select count(distinct customer_id) from marts.fct_orders where is_completed and order_date between '2025-01-01' and '2025-12-31'"
+    reference_query: {metrics: [active_buyers], start: "2025-01-01", end: "2025-12-31"}

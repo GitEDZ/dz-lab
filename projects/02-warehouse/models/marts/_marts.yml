@@ -24,3 +24,10 @@ models:
   - name: fct_marketing_daily
     data_tests:
       - dbt_utils_free_unique_combo: {arguments: {columns: [day, channel]}}
+  - name: fct_support_tickets
+    columns:
+      - name: ticket_id
+        data_tests: [unique, not_null]
+      - name: customer_id
+        data_tests:
+          - relationships: {arguments: {to: ref('dim_customers'), field: customer_id}}

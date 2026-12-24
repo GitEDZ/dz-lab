@@ -1,0 +1,17 @@
+[
+{"id": "q01", "sql": "SELECT SUM(net_revenue) AS revenue_2025 FROM marts.fct_orders WHERE year(order_date) = 2025"},
+{"id": "q02", "sql": "SELECT COUNT(*) AS completed_orders_2024 FROM marts.fct_orders WHERE status = 'completed' AND year(order_date) = 2024"},
+{"id": "q03", "sql": "SELECT SUM(net_revenue) / COUNT(*) FILTER (WHERE status = 'completed') AS avg_order_value_q4_2025 FROM marts.fct_orders WHERE order_date >= DATE '2025-10-01' AND order_date < DATE '2026-01-01'"},
+{"id": "q04", "sql": "SELECT c.region, SUM(o.net_revenue) AS revenue_2025 FROM marts.fct_orders o JOIN marts.dim_customers c ON o.customer_id = c.customer_id WHERE year(o.order_date) = 2025 GROUP BY c.region ORDER BY revenue_2025 DESC LIMIT 1"},
+{"id": "q05", "sql": "SELECT SUM(quantity) AS kitchen_units_2024 FROM marts.fct_order_lines WHERE category = 'Kitchen' AND status = 'completed' AND year(order_date) = 2024"},
+{"id": "q06", "sql": "SELECT SUM(line_amount) AS bedding_item_sales_2024 FROM marts.fct_order_lines WHERE category = 'Bedding' AND status = 'completed' AND year(order_date) = 2024"},
+{"id": "q07", "sql": "SELECT (SELECT SUM(spend) FROM marts.fct_marketing_daily WHERE channel = 'social' AND year(day) = 2025) / (SELECT COUNT(*) FROM marts.dim_customers WHERE acquisition_channel = 'social' AND year(signup_date) = 2025) AS social_cac_2025"},
+{"id": "q08", "sql": "SELECT COUNT(*) FILTER (WHERE status = 'cancelled') * 1.0 / COUNT(*) AS cancel_rate_2025 FROM marts.fct_orders WHERE year(order_date) = 2025"},
+{"id": "q09", "sql": "SELECT (SUM(net_revenue) - SUM(cogs)) / SUM(net_revenue) * 100 AS gross_margin_pct_2025 FROM marts.fct_orders WHERE year(order_date) = 2025"},
+{"id": "q10", "sql": "SELECT strftime(order_date, '%Y-%m') AS month_2025, SUM(net_revenue) AS revenue FROM marts.fct_orders WHERE year(order_date) = 2025 GROUP BY 1 ORDER BY revenue DESC LIMIT 1"},
+{"id": "q11", "sql": "SELECT SUM(net_revenue) AS first_order_revenue_2025 FROM marts.fct_orders WHERE is_first_order AND year(order_date) = 2025"},
+{"id": "q12", "sql": "SELECT SUM(o.net_revenue) AS email_acquired_revenue_2025 FROM marts.fct_orders o JOIN marts.dim_customers c ON o.customer_id = c.customer_id WHERE c.acquisition_channel = 'email' AND year(o.order_date) = 2025"},
+{"id": "q13", "sql": "SELECT COUNT(*) AS new_customers_q3_2025 FROM marts.dim_customers WHERE signup_date >= DATE '2025-07-01' AND signup_date < DATE '2025-10-01'"},
+{"id": "q14", "sql": "SELECT COUNT(*) AS damaged_item_tickets_2025 FROM marts.fct_support_tickets WHERE ticket_type = 'damaged_item' AND year(opened_date) = 2025"},
+{"id": "q15", "sql": "SELECT COUNT(DISTINCT customer_id) AS active_buyers_2025 FROM marts.fct_orders WHERE status = 'completed' AND year(order_date) = 2025"}
+]

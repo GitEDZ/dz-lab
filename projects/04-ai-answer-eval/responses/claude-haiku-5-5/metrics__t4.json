@@ -1,0 +1,17 @@
+[
+  {"id": "q01", "query": {"metrics": ["net_revenue"], "start": "2025-01-01", "end": "2025-12-31"}},
+  {"id": "q02", "query": {"metrics": ["completed_orders"], "start": "2024-01-01", "end": "2024-12-31"}},
+  {"id": "q03", "query": {"metrics": ["average_order_value"], "start": "2025-10-01", "end": "2025-12-31"}},
+  {"id": "q04", "query": {"metrics": ["net_revenue"], "group_by": ["region"], "start": "2025-01-01", "end": "2025-12-31", "order_by": "-net_revenue", "limit": 1}},
+  {"id": "q05", "query": {"metrics": ["units_sold"], "start": "2024-01-01", "end": "2024-12-31", "filters": [{"dimension": "category", "op": "=", "value": "Kitchen"}]}},
+  {"id": "q06", "query": {"metrics": ["item_sales"], "start": "2024-01-01", "end": "2024-12-31", "filters": [{"dimension": "category", "op": "=", "value": "Bedding"}]}},
+  {"id": "q07", "query": {"metrics": ["customer_acquisition_cost"], "start": "2025-01-01", "end": "2025-12-31", "filters": [{"dimension": "acquisition_channel", "op": "=", "value": "social"}]}},
+  {"id": "q08", "query": {"metrics": ["cancel_rate"], "start": "2025-01-01", "end": "2025-12-31"}},
+  {"id": "q09", "query": {"metrics": ["gross_margin_pct"], "start": "2025-01-01", "end": "2025-12-31"}},
+  {"id": "q10", "query": {"metrics": ["net_revenue"], "grain": "month", "start": "2025-01-01", "end": "2025-12-31", "order_by": "-net_revenue", "limit": 1}},
+  {"id": "q11", "query": {"metrics": ["net_revenue"], "start": "2025-01-01", "end": "2025-12-31", "filters": [{"dimension": "is_first_order", "op": "=", "value": true}]}},
+  {"id": "q12", "query": {"metrics": ["net_revenue"], "start": "2025-01-01", "end": "2025-12-31", "filters": [{"dimension": "acquisition_channel", "op": "=", "value": "email"}]}},
+  {"id": "q13", "query": {"metrics": ["new_customers"], "start": "2025-07-01", "end": "2025-09-30"}},
+  {"id": "q14", "query": {"metrics": ["support_tickets"], "start": "2025-01-01", "end": "2025-12-31", "filters": [{"dimension": "ticket_type", "op": "=", "value": "damaged_item"}]}},
+  {"id": "q15", "query": {"metrics": ["active_buyers"], "start": "2025-01-01", "end": "2025-12-31"}}
+]

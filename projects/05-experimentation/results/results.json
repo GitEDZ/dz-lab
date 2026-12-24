@@ -1,0 +1,58 @@
+{
+  "settings": {
+    "sims": 2000,
+    "n_per_arm": 4800
+  },
+  "no_effect": {
+    "sig": 0.043,
+    "sig_cuped": 0.046,
+    "cover": 0.957,
+    "cover_cuped": 0.954,
+    "width": 0.08194960440853272,
+    "width_cuped": 0.07463474908107275,
+    "corr": 0.4125542863152143
+  },
+  "lift_8pct": {
+    "sig": 0.9595,
+    "sig_cuped": 0.9835,
+    "cover": 0.944,
+    "cover_cuped": 0.941,
+    "width": 0.08427035193150681,
+    "width_cuped": 0.0765874598331987,
+    "corr": 0.41667350576038453
+  },
+  "peeking_5_looks": {
+    "naive_false_positive": 0.1215,
+    "obf_false_positive": 0.043,
+    "boundaries": [
+      4.565,
+      3.228,
+      2.636,
+      2.283,
+      2.042
+    ]
+  },
+  "fernwood": {
+    "planted_lift": 0.08,
+    "n_control": 4866,
+    "n_treatment": 4761,
+    "srm_p": 0.2845527306320394,
+    "plain_lift": 0.047227938825618265,
+    "plain_ci": [
+      0.004094144789580453,
+      0.09036173286165607
+    ],
+    "plain_p": 0.03187309492646824,
+    "cuped_lift": 0.06725655733262809,
+    "cuped_ci": [
+      0.029268632520188735,
+      0.10524448214506746
+    ],
+    "cuped_p": 0.000520339475835232,
+    "pre_post_correlation": 0.4884569090441563,
+    "mde_plain": 0.05948605731370209,
+    "mde_cuped": 0.05190682081079406,
+    "n_needed_for_planted_lift_plain": 2633,
+    "n_needed_for_planted_lift_cuped": 2005
+  }
+}
