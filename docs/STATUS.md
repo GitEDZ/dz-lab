@@ -4,7 +4,8 @@
 planted ground truth, so every result is graded. Repo: GitEDZ/dz-lab, private.
 
 **Current state (2026-12-24):** all ten projects built, tested and pushed. Clean run from
-scratch: banned-terms scan 0 hits, ruff clean, dbt PASS=45, pytest 74 passed.
+scratch: banned-terms scan 0 hits, ruff clean, dbt PASS=45, pytest 74 passed. The same
+steps pass in GitHub Actions on main.
 
 **Locked decisions**
 - One repo, one folder per project; projects build on each other in order.
@@ -19,7 +20,6 @@ scratch: banned-terms scan 0 hits, ruff clean, dbt PASS=45, pytest 74 passed.
 - 04 live API runner and a second, stronger model.
 - 08 transformer sentence embeddings (model host was blocked in the build environment).
 - 09 live session with a desktop assistant.
-- GitHub Actions has not run yet on GitHub; the same steps pass locally.
 - Scoreboard numbers in README are typed from results files, not generated.
 - Repo is private. Owner flips it public.
 
