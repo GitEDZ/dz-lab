@@ -4,11 +4,12 @@ A dbt project that turns Fernwood's raw exports into a tested star schema. It ru
 locally, and the same models run on Snowflake by switching the target.
 
 ```
-raw parquet ──> staging (8 views: clean, rename, dedupe) ──> marts (6 tables)
+raw parquet ──> staging (8 views: clean, rename, dedupe) ──> marts (7 tables)
                                                                fct_orders
                                                                fct_order_lines
                                                                fct_subscriptions
                                                                fct_marketing_daily
+                                                               fct_support_tickets
                                                                dim_customers
                                                                dim_products
 ```
@@ -27,7 +28,7 @@ Measured on this data. Each row is a plausible query someone would write against
 | Mistake | Effect |
 |---|---|
 | Revenue = sum of `order_total` (2025) | $25.50M instead of $24.18M, **5.5% too high** (includes shipping, cancelled and refunded orders) |
-| Revenue = quantity x product price (2024) | $9.73M instead of $9.26M, **5.0% too high** (products table has today's price) |
+| Item sales = quantity x product price (2024) | $9.73M instead of $9.26M, **5.0% too high** (products table has today's price) |
 | Orders = count of raw rows (2025) | 120,477 instead of 119,991 (export repeats rows) |
 
 ## Run
@@ -45,4 +46,4 @@ account.]
 
 ## Result
 
-`dbt build`: PASS=41 WARN=0 ERROR=0 (8 views, 6 tables, 27 tests) in under 2 seconds.
+`dbt build`: PASS=45 WARN=0 ERROR=0 (8 views, 7 tables, 30 tests) in a few seconds.

@@ -1,0 +1,83 @@
+{
+  "history": [
+    {
+      "step": 250,
+      "loss": 0.3009,
+      "held_out_accuracy": 0.92
+    },
+    {
+      "step": 500,
+      "loss": 0.0054,
+      "held_out_accuracy": 1.0
+    },
+    {
+      "step": 750,
+      "loss": 0.0018,
+      "held_out_accuracy": 1.0
+    },
+    {
+      "step": 1000,
+      "loss": 0.001,
+      "held_out_accuracy": 1.0
+    },
+    {
+      "step": 1250,
+      "loss": 0.0007,
+      "held_out_accuracy": 1.0
+    },
+    {
+      "step": 1500,
+      "loss": 0.0006,
+      "held_out_accuracy": 1.0
+    }
+  ],
+  "seconds": 63.9,
+  "train_accuracy": 1.0,
+  "held_out_accuracy": 1.0,
+  "held_out_problems": 2000,
+  "parameters": 101772,
+  "attention_from_equals_sign_layer1": {
+    "positions": [
+      "a",
+      "a",
+      "+",
+      "b",
+      "b",
+      "="
+    ],
+    "heads": [
+      [
+        0.001,
+        0.511,
+        0.0,
+        0.0,
+        0.488,
+        0.0
+      ],
+      [
+        0.001,
+        0.482,
+        0.007,
+        0.001,
+        0.502,
+        0.007
+      ],
+      [
+        0.005,
+        0.419,
+        0.063,
+        0.005,
+        0.417,
+        0.09
+      ],
+      [
+        0.006,
+        0.181,
+        0.259,
+        0.006,
+        0.204,
+        0.344
+      ]
+    ]
+  }
+}

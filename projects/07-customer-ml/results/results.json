@@ -7,87 +7,87 @@
       "recency rule": {
         "auc": 0.8164121521074561,
         "average_precision": 0.6095542887540515,
-        "top_decile_rate": 0.667612293144208,
-        "top_decile_lift": 2.0744695206803696
+        "top_decile_rate": 0.6668242710795902,
+        "top_decile_lift": 2.072020902265969
       },
       "logistic regression": {
         "auc": 0.8365441818349713,
         "average_precision": 0.6913769680784021,
         "top_decile_rate": 0.7929078014184398,
         "top_decile_lift": 2.463799848570099,
-        "brier": 0.15198676047642085
+        "brier": 0.15198676047642087
       },
       "gradient boosting": {
-        "auc": 0.8521997363766471,
-        "average_precision": 0.7103388212654875,
-        "top_decile_rate": 0.81150512214342,
-        "top_decile_lift": 2.521587243149958,
-        "brier": 0.14499168167410126
+        "auc": 0.8518342492353018,
+        "average_precision": 0.7093623157067863,
+        "top_decile_rate": 0.807880220646178,
+        "top_decile_lift": 2.510323598443714,
+        "brier": 0.14520006710256286
       }
     },
     "brier_of_always_guessing_base_rate": 0.22078382547839165,
     "calibration_gradient_boosting": [
       {
-        "predicted": 0.008710204505829449,
-        "actual": 0.0028364323983611725,
+        "predicted": 0.006345829696248327,
+        "actual": 0.003624330286794831,
         "n": 6346
       },
       {
-        "predicted": 0.012230297122920005,
-        "actual": 0.01008668242710796,
+        "predicted": 0.009740303875774516,
+        "actual": 0.009613869188337273,
         "n": 6345
       },
       {
-        "predicted": 0.035786611148527714,
-        "actual": 0.036249014972419225,
+        "predicted": 0.03372628750756657,
+        "actual": 0.03530338849487786,
         "n": 6345
       },
       {
-        "predicted": 0.12332881168451926,
-        "actual": 0.12939322301024428,
+        "predicted": 0.12278166299614987,
+        "actual": 0.1309692671394799,
         "n": 6345
       },
       {
-        "predicted": 0.2592518522584189,
-        "actual": 0.25721040189125294,
+        "predicted": 0.25482864260399685,
+        "actual": 0.2540583136327817,
         "n": 6345
       },
       {
-        "predicted": 0.3632100154812242,
-        "actual": 0.3525610717100079,
+        "predicted": 0.36876218822443685,
+        "actual": 0.3542947202521671,
         "n": 6345
       },
       {
-        "predicted": 0.46183846743747203,
-        "actual": 0.4458628841607565,
+        "predicted": 0.4654753586104933,
+        "actual": 0.4457052797478329,
         "n": 6345
       },
       {
-        "predicted": 0.5599975856350347,
-        "actual": 0.5344365642237983,
+        "predicted": 0.5555190609856445,
+        "actual": 0.5342789598108747,
         "n": 6345
       },
       {
-        "predicted": 0.6630800059268412,
-        "actual": 0.638140267927502,
+        "predicted": 0.667791298148775,
+        "actual": 0.6425531914893617,
         "n": 6345
       },
       {
-        "predicted": 0.8215888726886847,
-        "actual": 0.81150512214342,
+        "predicted": 0.8283441488654119,
+        "actual": 0.807880220646178,
         "n": 6345
       }
     ],
     "auc_drop_when_shuffled": {
-      "days_since_last_order": 0.22224086575764523,
-      "is_plus": 0.01884937472247117,
-      "tenure_days": 0.01744082535218039,
-      "orders_365": 0.012739019481456726,
-      "orders_90": 0.002170172012974314,
-      "revenue_365": 0.0021255341256720683,
-      "snap_month": 0.00035656422990582026,
-      "orders_30": 7.218618852800063e-05,
-      "tickets_90": 6.714517887251858e-07
+      "days_since_last_order": 0.21020797115242817,
+      "is_plus": 0.020071409011534036,
+      "tenure_days": 0.019087193272572134,
+      "orders_365": 0.018179063832782116,
+      "revenue_365": 0.002895741677793384,
+      "orders_90": 0.0027269694255680488,
+      "snap_month": 0.00037535065431615333,
+      "orders_30": 5.3527226152372265e-05,
+      "tickets_90": -1.1874454175053728e-05
     }
   },
   "part_b_churn": {
@@ -102,38 +102,38 @@
     ],
     "planted_ticket_effect_points": 0.04,
     "auc_planted_driver_only": 0.5316389951804431,
-    "auc_honest_model": 0.51786668218839,
-    "auc_leaky_model": 0.9866985880995729
+    "auc_honest_model": 0.5177213976220885,
+    "auc_leaky_model": 0.9896708231536355
   },
   "part_c_segments": {
     "snapshot": "2025-09-01",
     "segments": [
       {
-        "customers": 3187,
+        "customers": 3169,
         "days_since_last_order": 13.0,
-        "orders_last_year": 16.707,
-        "revenue_last_year": 3400.109,
-        "ordered_next_30": 0.658
+        "orders_last_year": 16.742,
+        "revenue_last_year": 3408.657,
+        "ordered_next_30": 0.66
       },
       {
-        "customers": 2599,
+        "customers": 2610,
         "days_since_last_order": 14.0,
-        "orders_last_year": 4.517,
-        "revenue_last_year": 880.35,
+        "orders_last_year": 4.52,
+        "revenue_last_year": 880.76,
         "ordered_next_30": 0.492
       },
       {
-        "customers": 3823,
-        "days_since_last_order": 95.0,
-        "orders_last_year": 6.243,
-        "revenue_last_year": 1258.81,
-        "ordered_next_30": 0.219
+        "customers": 3813,
+        "days_since_last_order": 94.0,
+        "orders_last_year": 6.281,
+        "revenue_last_year": 1265.706,
+        "ordered_next_30": 0.22
       },
       {
-        "customers": 3044,
+        "customers": 3061,
         "days_since_last_order": 142.0,
-        "orders_last_year": 1.587,
-        "revenue_last_year": 263.09,
+        "orders_last_year": 1.594,
+        "revenue_last_year": 264.781,
         "ordered_next_30": 0.151
       }
     ]

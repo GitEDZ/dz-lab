@@ -66,7 +66,7 @@ If a test fails, the build fails. A broken definition never reaches a dashboard.
 
 ## 7. What it proves, in numbers
 
-Querying the raw files the obvious way overstates 2025 revenue by 5.5% and 2024 revenue by 5.0%,
+Querying the raw files the obvious way overstates 2025 revenue by 5.5% and 2024 item sales by 5.0%,
 and overcounts orders. The warehouse makes those mistakes impossible for anyone who uses it.
 
 ## 8. What you would say in an interview, in 30 seconds
