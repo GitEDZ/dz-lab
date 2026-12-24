@@ -22,7 +22,7 @@ steps pass in GitHub Actions on main.
 - 09 live session with a desktop assistant.
 - Scoreboard numbers in README are typed from results files, not generated.
 
-**Next action:** owner works the DRILL.md files in order (01 first); then decide on going public.
+**Next action:** owner works the DRILL.md files in order (01 first).
 
 **Key paths**
 - Answer key: `projects/01-fernwood-world/fernwood_world.py` -> `data/raw/truths.json`
