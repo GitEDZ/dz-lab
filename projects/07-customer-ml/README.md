@@ -13,10 +13,10 @@ Trained on monthly snapshots through June 2025, tested on August to November 202
 | Logistic regression | 0.837 | 79% | 2.5x |
 | Gradient boosting | 0.852 | 81% | 2.5x |
 
-- **Calibrated:** when the model says 82%, 81% ordered; when it says 4%, 4% ordered. The
-  largest gap across ten groups is under 3 points.
+- **Calibrated:** when the model says 83%, 81% ordered; when it says 3%, 3% ordered. The
+  largest gap across ten groups is about 3 points.
 - **What drives it:** days since last order, by a wide margin. Shuffling that one input drops
-  AUC by 0.22; the next largest (Plus membership) drops it by 0.02.
+  AUC by 0.22; the next largest (orders in the last year) drops it by 0.02.
 - **The honest framing:** a one-line rule gets 0.816. The model's real gain is 0.036 of AUC
   and 14 points of precision in the top decile, plus probabilities you can plan with.
 
@@ -49,9 +49,9 @@ against what each group did next.
 
 | Segment | Customers | Days since last order | Orders last year | Ordered in next 30 days |
 |---|---|---|---|---|
-| Frequent and recent | 3,187 | 13 | 16.7 | 66% |
-| Recent, light | 2,599 | 14 | 4.5 | 49% |
-| Cooling off | 3,823 | 95 | 6.2 | 22% |
+| Frequent and recent | 3,200 | 13 | 16.7 | 66% |
+| Recent, light | 2,609 | 14 | 4.5 | 49% |
+| Cooling off | 3,800 | 95 | 6.3 | 22% |
 | Drifted away | 3,044 | 142 | 1.6 | 15% |
 
 Segment names are mine. The check that matters is the last column: the groups behave

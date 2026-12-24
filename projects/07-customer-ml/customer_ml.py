@@ -98,6 +98,7 @@ def order_snapshots(con) -> pd.DataFrame:
         join past p using (customer_id, snap)
         join future f using (customer_id, snap)
         join tickets k using (customer_id, snap)
+        order by b.customer_id, b.snap   -- fixed row order keeps every run identical
     """).df()
 
 
@@ -189,6 +190,7 @@ def churn_snapshots(con) -> pd.DataFrame:
             r.tenure_days as total_tenure_days,   -- LEAK: computed from the end date
             r.ended_on is not null and r.ended_on <= r.snap + 30 as churned_next_30
         from renewals r
+        order by r.subscription_id, r.snap
     """).df()
 
 
