@@ -1,7 +1,7 @@
 # STATUS
 
 **What it is:** dz-lab, ten data and AI projects on one synthetic company (Fernwood Goods) with
-planted ground truth, so every result is graded. Repo: GitEDZ/dz-lab, private.
+planted ground truth, so every result is graded. Repo: GitEDZ/dz-lab, public since 2026-12-24.
 
 **Current state (2026-12-24):** all ten projects built, tested and pushed. Clean run from
 scratch: banned-terms scan 0 hits, ruff clean, dbt PASS=45, pytest 74 passed. The same
@@ -21,7 +21,6 @@ steps pass in GitHub Actions on main.
 - 08 transformer sentence embeddings (model host was blocked in the build environment).
 - 09 live session with a desktop assistant.
 - Scoreboard numbers in README are typed from results files, not generated.
-- Repo is private. Owner flips it public.
 
 **Next action:** owner works the DRILL.md files in order (01 first); then decide on going public.
 
