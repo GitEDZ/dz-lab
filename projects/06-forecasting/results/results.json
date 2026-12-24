@@ -1,0 +1,307 @@
+{
+  "folds": [
+    {
+      "origin": "2025-01-01",
+      "actual_total": 1299737.4100000004,
+      "naive (last value)": {
+        "abs_err": 267323.43,
+        "err": 241103.99000000005
+      },
+      "seasonal naive (last week)": {
+        "abs_err": 267191.1900000002,
+        "err": 267191.1900000002
+      },
+      "gradient boosting": {
+        "abs_err": 308337.8039539227,
+        "err": 308337.8039539227
+      },
+      "calendar regression": {
+        "abs_err": 89028.62177073203,
+        "err": -56014.57531029831
+      },
+      "covered": 22
+    },
+    {
+      "origin": "2025-01-29",
+      "actual_total": 1390641.25,
+      "naive (last value)": {
+        "abs_err": 130794.75000000012,
+        "err": -66111.05000000051
+      },
+      "seasonal naive (last week)": {
+        "abs_err": 114975.34999999982,
+        "err": -42748.69000000009
+      },
+      "gradient boosting": {
+        "abs_err": 129888.99896761922,
+        "err": -100869.72290556041
+      },
+      "calendar regression": {
+        "abs_err": 101318.6824024475,
+        "err": -27776.66803826247
+      },
+      "covered": 20
+    },
+    {
+      "origin": "2025-02-26",
+      "actual_total": 1529340.97,
+      "naive (last value)": {
+        "abs_err": 219871.65000000072,
+        "err": -213870.17000000074
+      },
+      "seasonal naive (last week)": {
+        "abs_err": 138771.98999999976,
+        "err": -88659.81000000017
+      },
+      "gradient boosting": {
+        "abs_err": 124233.09135222938,
+        "err": -93292.53426971528
+      },
+      "calendar regression": {
+        "abs_err": 87425.50749533044,
+        "err": -62673.38760713014
+      },
+      "covered": 20
+    },
+    {
+      "origin": "2025-03-26",
+      "actual_total": 1536544.7699999998,
+      "naive (last value)": {
+        "abs_err": 146165.95000000036,
+        "err": 75440.43000000049
+      },
+      "seasonal naive (last week)": {
+        "abs_err": 119726.69,
+        "err": 57934.99000000019
+      },
+      "gradient boosting": {
+        "abs_err": 104182.97114138692,
+        "err": 51153.445316272955
+      },
+      "calendar regression": {
+        "abs_err": 99813.95911620726,
+        "err": 50030.199150512126
+      },
+      "covered": 19
+    },
+    {
+      "origin": "2025-04-23",
+      "actual_total": 1642100.6300000004,
+      "naive (last value)": {
+        "abs_err": 183406.69000000038,
+        "err": -152962.63000000097
+      },
+      "seasonal naive (last week)": {
+        "abs_err": 166351.35000000018,
+        "err": -91563.87000000032
+      },
+      "gradient boosting": {
+        "abs_err": 120759.55411560388,
+        "err": -92944.64508964447
+      },
+      "calendar regression": {
+        "abs_err": 106865.2401740133,
+        "err": 24803.80284814733
+      },
+      "covered": 21
+    },
+    {
+      "origin": "2025-05-21",
+      "actual_total": 1713154.08,
+      "naive (last value)": {
+        "abs_err": 170255.26000000013,
+        "err": -20995.079999999907
+      },
+      "seasonal naive (last week)": {
+        "abs_err": 166512.7800000002,
+        "err": -61201.36000000005
+      },
+      "gradient boosting": {
+        "abs_err": 140488.417529528,
+        "err": -70883.06988416225
+      },
+      "calendar regression": {
+        "abs_err": 121523.76475032303,
+        "err": 40790.50920837513
+      },
+      "covered": 21
+    },
+    {
+      "origin": "2025-06-18",
+      "actual_total": 1823649.0200000003,
+      "naive (last value)": {
+        "abs_err": 194543.7000000003,
+        "err": -167451.2600000007
+      },
+      "seasonal naive (last week)": {
+        "abs_err": 105643.22000000012,
+        "err": -64687.90000000034
+      },
+      "gradient boosting": {
+        "abs_err": 93285.79375690078,
+        "err": -51611.77100059544
+      },
+      "calendar regression": {
+        "abs_err": 80012.61435658537,
+        "err": 11675.039341783078
+      },
+      "covered": 25
+    },
+    {
+      "origin": "2025-07-16",
+      "actual_total": 1876350.3300000003,
+      "naive (last value)": {
+        "abs_err": 152409.62999999995,
+        "err": -17536.17000000112
+      },
+      "seasonal naive (last week)": {
+        "abs_err": 115139.93000000011,
+        "err": -23517.690000000206
+      },
+      "gradient boosting": {
+        "abs_err": 102277.7055922263,
+        "err": 3533.5832385804315
+      },
+      "calendar regression": {
+        "abs_err": 97855.8215966322,
+        "err": 47684.70849895682
+      },
+      "covered": 23
+    },
+    {
+      "origin": "2025-08-13",
+      "actual_total": 1896173.9600000002,
+      "naive (last value)": {
+        "abs_err": 155823.10000000003,
+        "err": -26671.64000000021
+      },
+      "seasonal naive (last week)": {
+        "abs_err": 148922.36000000028,
+        "err": -78673.91999999998
+      },
+      "gradient boosting": {
+        "abs_err": 85483.71311106316,
+        "err": -29936.556733389167
+      },
+      "calendar regression": {
+        "abs_err": 128115.35712740837,
+        "err": 107030.35921617867
+      },
+      "covered": 21
+    },
+    {
+      "origin": "2025-09-10",
+      "actual_total": 1992647.5000000005,
+      "naive (last value)": {
+        "abs_err": 265607.06000000023,
+        "err": -264410.2200000002
+      },
+      "seasonal naive (last week)": {
+        "abs_err": 187674.30000000045,
+        "err": -119500.42000000013
+      },
+      "gradient boosting": {
+        "abs_err": 125440.72617047833,
+        "err": -110516.15251900812
+      },
+      "calendar regression": {
+        "abs_err": 116758.8050123546,
+        "err": 73743.03144278671
+      },
+      "covered": 23
+    },
+    {
+      "origin": "2025-10-08",
+      "actual_total": 2105372.2100000004,
+      "naive (last value)": {
+        "abs_err": 192825.05000000005,
+        "err": -106853.72999999936
+      },
+      "seasonal naive (last week)": {
+        "abs_err": 143431.04999999987,
+        "err": -52923.08999999958
+      },
+      "gradient boosting": {
+        "abs_err": 146957.46805789124,
+        "err": -77934.74716471916
+      },
+      "calendar regression": {
+        "abs_err": 132048.0643714292,
+        "err": 58883.27657386932
+      },
+      "covered": 22
+    },
+    {
+      "origin": "2025-11-05",
+      "actual_total": 2345663.19,
+      "naive (last value)": {
+        "abs_err": 228293.53000000032,
+        "err": -726.7499999996217
+      },
+      "seasonal naive (last week)": {
+        "abs_err": 241881.2500000003,
+        "err": -159439.46999999997
+      },
+      "gradient boosting": {
+        "abs_err": 166137.86515041027,
+        "err": -126986.39061717736
+      },
+      "calendar regression": {
+        "abs_err": 125528.31439638713,
+        "err": 85948.66740908298
+      },
+      "covered": 21
+    },
+    {
+      "origin": "2025-12-03",
+      "actual_total": 2921628.8100000005,
+      "naive (last value)": {
+        "abs_err": 294408.97000000195,
+        "err": -262560.6500000027
+      },
+      "seasonal naive (last week)": {
+        "abs_err": 486770.6300000006,
+        "err": -466756.0900000008
+      },
+      "gradient boosting": {
+        "abs_err": 383239.87780797755,
+        "err": -380928.51481918705
+      },
+      "calendar regression": {
+        "abs_err": 135850.53927167322,
+        "err": 74692.93753567341
+      },
+      "covered": 25
+    }
+  ],
+  "summary": {
+    "naive (last value)": {
+      "wape": 0.1080766137848872,
+      "bias": -0.040859251495505206
+    },
+    "seasonal naive (last week)": {
+      "wape": 0.09982103093669853,
+      "bias": -0.038405930768226106
+    },
+    "gradient boosting": {
+      "wape": 0.08435648395775179,
+      "bias": -0.03210564283213881
+    },
+    "calendar regression": {
+      "wape": 0.05907635308670234,
+      "bias": 0.017813227545426198
+    }
+  },
+  "interval_80_coverage": 0.7774725274725275,
+  "planted_effects_recovered": {
+    "weekend_vs_weekday": 1.1889801936245976,
+    "november_vs_base": 1.1387652047672732,
+    "december_vs_base": 1.4054198318637237
+  },
+  "planted_truth": {
+    "weekend_multiplier": 1.2,
+    "december_multiplier": 1.4,
+    "november_multiplier": 1.15,
+    "plus_purchase_multiplier": 1.3
+  }
+}
