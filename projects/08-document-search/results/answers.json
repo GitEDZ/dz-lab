@@ -1,0 +1,9 @@
+{
+  "claude-haiku-5-5": {
+    "correct_with_right_source": 35,
+    "abstained_though_passage_was_there": 1,
+    "unanswerable_abstained": 6,
+    "answerable": 36,
+    "unanswerable": 6
+  }
+}

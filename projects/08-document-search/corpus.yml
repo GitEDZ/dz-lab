@@ -1,0 +1,75 @@
+# Fernwood Goods help-center and policy documents. All invented for this lab.
+# Each document is split into passages; a passage is the unit that gets retrieved.
+documents:
+  - id: returns
+    title: Returns and refunds
+    passages:
+      - "You can return most items within 30 days of delivery. Items must be unused and in their original packaging. Start a return from the Orders page of your account."
+      - "For hygiene reasons, bedding, pillows and towels that have been used or washed cannot be returned unless they arrived defective."
+      - "Once we receive your return, the refund goes back to your original payment method. It usually appears within 5 to 7 business days."
+  - id: shipping
+    title: Shipping and delivery
+    passages:
+      - "Standard shipping costs $6.99 per order. Orders of $75 or more after discounts ship free."
+      - "Most orders arrive in 3 to 6 business days. You will get a tracking link by email as soon as the parcel leaves our warehouse."
+      - "We deliver to all 50 US states, including PO boxes. We do not ship internationally at this time."
+  - id: plus
+    title: Fernwood Plus membership
+    passages:
+      - "Fernwood Plus costs $9 per month. Members get free shipping on every order, with no minimum spend."
+      - "You can cancel Plus at any time from your account settings. Your benefits continue until the end of the current billing month and you will not be charged again."
+      - "Plus members get access to seasonal sales 48 hours before everyone else."
+  - id: order_changes
+    title: Changing or cancelling an order
+    passages:
+      - "You can cancel an order for a full refund within 2 hours of placing it. After that it has usually been packed and can no longer be stopped."
+      - "To change the delivery address, contact support before the order ships. Once a tracking number exists the address is locked."
+      - "We cannot add items to an order that has already been placed. Place a second order instead; if both ship together we refund the extra shipping fee."
+  - id: damaged
+    title: Damaged, defective or wrong items
+    passages:
+      - "If something arrives broken or faulty, tell us within 14 days of delivery and include a photo. We will send a replacement or refund you, whichever you prefer."
+      - "For damaged items that cost under $40 you do not need to send anything back. Keep or recycle the item."
+      - "If we sent the wrong product, we email a prepaid label so the return costs you nothing, and we ship the correct item right away."
+  - id: cast_iron
+    title: Caring for cast iron cookware
+    passages:
+      - "Before first use, rub a thin layer of cooking oil over the whole pan and bake it upside down at 450 degrees Fahrenheit for one hour. This builds the non-stick seasoning."
+      - "Never put cast iron in the dishwasher and do not leave it to soak. Wash by hand with hot water, then dry it on the stove straight away."
+      - "If rust spots appear, scrub them off with steel wool, rinse, dry and season the pan again."
+  - id: bedding_care
+    title: Caring for linen and bedding
+    passages:
+      - "Machine wash linen sheets in cold water on a gentle cycle and tumble dry on low. Do not use bleach or fabric softener."
+      - "Linen feels crisp at first and gets softer with every wash. Wrinkles are normal for the fabric."
+      - "Fluff down pillows daily and air them outside twice a year. Wash them no more than once every six months."
+  - id: discounts
+    title: Promo codes and discounts
+    passages:
+      - "New customers get 10 percent off their first order with the code WELCOME10."
+      - "The code SEASON15 gives 15 percent off during November and December."
+      - "Only one promo code can be used per order. Codes cannot be applied to gift cards."
+  - id: payments
+    title: Payment methods and gift cards
+    passages:
+      - "We accept Visa, Mastercard, American Express and Discover, plus Apple Pay and Google Pay. We do not accept checks or cash on delivery."
+      - "Fernwood gift cards never expire and have no fees. They can be used across several orders until the balance runs out."
+      - "You can split one order across a gift card and one credit card. Two credit cards on the same order are not supported."
+  - id: price_adjust
+    title: Price adjustments
+    passages:
+      - "If we lower the price of something you bought within the last 14 days, contact us and we will refund the difference."
+      - "We do not match the prices of other retailers."
+      - "Price adjustments do not apply to clearance items or to purchases made with a promo code."
+  - id: warranty
+    title: Product warranties
+    passages:
+      - "All Fernwood cookware carries a lifetime warranty against defects in materials and workmanship."
+      - "Lamps and other electrical items are covered for 2 years. Textiles such as sheets, towels and rugs are covered for 1 year."
+      - "Warranty claims need proof of purchase, such as your order number. Normal wear, misuse and accidental damage are not covered."
+  - id: account
+    title: Your account and privacy
+    passages:
+      - "To delete your account and personal data, submit a request from the Privacy page. Deletion is completed within 30 days."
+      - "Changing the email address on your account requires clicking a verification link sent to the new address."
+      - "You can stop marketing emails at any time with the unsubscribe link in any email. Order and delivery notices will still be sent."

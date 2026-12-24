@@ -1,0 +1,47 @@
+# gold = document id and passage number (1-based). style: same_words shares key terms with the
+# passage; different_words asks the same thing in other vocabulary. fact = text a correct answer
+# must contain. The unanswerable questions have no answer anywhere in the corpus.
+questions:
+  - {id: s01, style: same_words, gold: returns.1, fact: "30 days", ask: "How many days do I have to return an item after delivery?"}
+  - {id: d01, style: different_words, gold: returns.2, fact: "cannot", ask: "I slept on the duvet cover for a week and don't like it. Can I send it back?"}
+  - {id: s02, style: same_words, gold: returns.3, fact: "5 to 7", ask: "How long does a refund take to reach my original payment method?"}
+  - {id: s03, style: same_words, gold: shipping.1, fact: "6.99", ask: "How much does standard shipping cost?"}
+  - {id: d02, style: different_words, gold: shipping.2, fact: "3 to 6", ask: "When will my parcel get here?"}
+  - {id: d03, style: different_words, gold: shipping.3, fact: "not", ask: "Can you send a package to my sister in Canada?"}
+  - {id: s04, style: same_words, gold: plus.1, fact: "$9", ask: "What does Fernwood Plus cost per month?"}
+  - {id: d04, style: different_words, gold: plus.2, fact: "end of the current billing month", ask: "If I quit the membership today, do I lose the perks immediately?"}
+  - {id: d05, style: different_words, gold: plus.3, fact: "48 hours", ask: "Do subscribers get to shop promotions early?"}
+  - {id: s05, style: same_words, gold: order_changes.1, fact: "2 hours", ask: "How long after placing an order can I cancel it?"}
+  - {id: d06, style: different_words, gold: order_changes.2, fact: "before", ask: "I typed the wrong house number. Can it still be fixed?"}
+  - {id: d07, style: different_words, gold: order_changes.3, fact: "second order", ask: "I forgot a lamp. Can you put it in the box with what I just bought?"}
+  - {id: s06, style: same_words, gold: damaged.1, fact: "14 days", ask: "My item arrived broken. How many days do I have to tell you?"}
+  - {id: d08, style: different_words, gold: damaged.2, fact: "do not need", ask: "A cheap vase showed up cracked. Do I have to mail it to you?"}
+  - {id: d09, style: different_words, gold: damaged.3, fact: "prepaid label", ask: "You shipped me a rug instead of a mirror. Who pays the postage to fix this?"}
+  - {id: s07, style: same_words, gold: cast_iron.1, fact: "450", ask: "At what temperature do I bake a cast iron pan to season it?"}
+  - {id: d10, style: different_words, gold: cast_iron.2, fact: "hand", ask: "Is it okay to leave my skillet in the sink overnight?"}
+  - {id: s08, style: same_words, gold: cast_iron.3, fact: "steel wool", ask: "How do I remove rust spots from the pan?"}
+  - {id: s09, style: same_words, gold: bedding_care.1, fact: "cold", ask: "What water temperature should I machine wash linen sheets in?"}
+  - {id: d11, style: different_words, gold: bedding_care.2, fact: "softer", ask: "The new sheets feel scratchy and stiff. Is something wrong with them?"}
+  - {id: d12, style: different_words, gold: bedding_care.3, fact: "six months", ask: "How often should I launder a feather cushion for my bed?"}
+  - {id: s10, style: same_words, gold: discounts.1, fact: "WELCOME10", ask: "What promo code gives new customers 10 percent off the first order?"}
+  - {id: d13, style: different_words, gold: discounts.2, fact: "SEASON15", ask: "Is there a holiday coupon?"}
+  - {id: d14, style: different_words, gold: discounts.3, fact: "one", ask: "Can I stack two coupons at checkout?"}
+  - {id: s11, style: same_words, gold: payments.1, fact: "not accept checks", ask: "Do you accept checks or cash on delivery?"}
+  - {id: s12, style: same_words, gold: payments.2, fact: "never expire", ask: "Do Fernwood gift cards expire?"}
+  - {id: d15, style: different_words, gold: payments.3, fact: "not supported", ask: "Can my roommate and I each put half on our own Visa?"}
+  - {id: d16, style: different_words, gold: price_adjust.1, fact: "refund the difference", ask: "The blanket I bought last week is now cheaper on your site. Can I get money back?"}
+  - {id: d17, style: different_words, gold: price_adjust.2, fact: "not match", ask: "Another store sells the same kettle for less. Will you beat it?"}
+  - {id: s13, style: same_words, gold: price_adjust.3, fact: "clearance", ask: "Do price adjustments apply to clearance items?"}
+  - {id: s14, style: same_words, gold: warranty.1, fact: "lifetime", ask: "What warranty does Fernwood cookware carry?"}
+  - {id: d18, style: different_words, gold: warranty.2, fact: "2 years", ask: "My bedside light stopped working after 18 months. Am I covered?"}
+  - {id: s15, style: same_words, gold: warranty.3, fact: "proof of purchase", ask: "What do I need to make a warranty claim?"}
+  - {id: s16, style: same_words, gold: account.1, fact: "30 days", ask: "How do I delete my account and personal data?"}
+  - {id: s17, style: same_words, gold: account.2, fact: "verification", ask: "How do I change the email address on my account?"}
+  - {id: d19, style: different_words, gold: account.3, fact: "unsubscribe", ask: "How do I make the newsletters stop?"}
+unanswerable:
+  - {id: u01, ask: "What is the weight limit of the hammock?"}
+  - {id: u02, ask: "Do you offer financing or pay-in-four installments?"}
+  - {id: u03, ask: "Where is Fernwood's headquarters?"}
+  - {id: u04, ask: "What thread count are the linen sheets?"}
+  - {id: u05, ask: "Do you have a showroom I can visit in Denver?"}
+  - {id: u06, ask: "Can you assemble furniture in my home?"}
